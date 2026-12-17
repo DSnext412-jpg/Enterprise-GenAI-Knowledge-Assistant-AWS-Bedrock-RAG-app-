@@ -1,0 +1,29 @@
+{
+  "app": "python app.py",
+  "watch": {
+    "include": ["**"],
+    "exclude": [
+      "README.md",
+      "cdk*.json",
+      "**/__pycache__",
+      "**/*.pyc",
+      ".venv/**",
+      "cdk.out/**",
+      "tests/**"
+    ]
+  },
+  "context": {
+    "@aws-cdk/aws-lambda:recognizeLayerVersion": true,
+    "@aws-cdk/core:checkSecretUsage": true,
+    "@aws-cdk/aws-iam:minimizePolicies": true,
+    "@aws-cdk/core:validateSnapshotRemovalPolicy": true,
+    "@aws-cdk/aws-lambda:createNewPoliciesWithAddToRolePolicy": false,
+    "@aws-cdk/aws-s3:serverAccessLogsUseBucketPolicy": true,
+    "@aws-cdk/aws-cloudformation:parseTemplateWithRawJson": true,
+    "stage": "dev",
+    "enableOpenSearch": true,
+    "enableGroundingCheck": false,
+    "embeddingDimension": 1024,
+    "allowedOrigins": ["http://localhost:5173"]
+  }
+}

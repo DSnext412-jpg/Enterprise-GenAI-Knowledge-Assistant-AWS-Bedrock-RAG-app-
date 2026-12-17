@@ -1,0 +1,80 @@
+[
+  {
+    "id": "retention-customer-logs",
+    "query": "How long are customer request logs retained?",
+    "expected_source_keys": ["documents/data-retention.md"],
+    "expected_title_contains": "Data Retention",
+    "expected_terms": ["90 days"]
+  },
+  {
+    "id": "retention-analytics",
+    "query": "How long are analytics aggregates kept?",
+    "expected_source_keys": ["documents/data-retention.md"],
+    "expected_terms": ["13 months"]
+  },
+  {
+    "id": "retention-backups",
+    "query": "What is the backup retention period and when can I restore one?",
+    "expected_source_keys": ["documents/data-retention.md"],
+    "expected_terms": ["35 days"]
+  },
+  {
+    "id": "prod-db-access",
+    "query": "How do I request read-only access to a production database?",
+    "expected_source_keys": ["documents/access-control.md"],
+    "expected_title_contains": "Access Control",
+    "expected_terms": ["access portal", "eight hours"]
+  },
+  {
+    "id": "access-review",
+    "query": "How often are access reviews performed and what happens if a manager does not respond?",
+    "expected_source_keys": ["documents/access-control.md"],
+    "expected_terms": ["quarter", "suspended"]
+  },
+  {
+    "id": "sev1-escalation",
+    "query": "What is the escalation process for a Sev-1 incident?",
+    "expected_source_keys": ["documents/incident-response.md"],
+    "expected_title_contains": "Incident",
+    "expected_terms": ["five minutes", "secondary on-call"]
+  },
+  {
+    "id": "incident-comms",
+    "query": "How often should status updates be posted during a Sev-1?",
+    "expected_source_keys": ["documents/incident-response.md"],
+    "expected_terms": ["30 minutes"]
+  },
+  {
+    "id": "onboarding-day-one",
+    "query": "What should a new engineer do on their first day?",
+    "expected_source_keys": ["documents/onboarding.md"],
+    "expected_title_contains": "Onboarding",
+    "expected_terms": ["employee group", "buddy"]
+  },
+  {
+    "id": "travel-hotel-limit",
+    "query": "What is the hotel limit for tier-1 cities?",
+    "expected_source_keys": ["documents/travel-expense.md"],
+    "expected_title_contains": "Travel",
+    "expected_terms": ["200 USD"]
+  },
+  {
+    "id": "travel-flight-class",
+    "query": "When can I book premium economy or business class?",
+    "expected_source_keys": ["documents/travel-expense.md"],
+    "expected_terms": ["six hours", "director approval"]
+  },
+  {
+    "id": "search-consistency",
+    "query": "How quickly does the search index reflect a newly uploaded document?",
+    "expected_source_keys": ["documents/platform-architecture.md"],
+    "expected_title_contains": "Architecture",
+    "expected_terms": ["five minutes"]
+  },
+  {
+    "id": "cache-key-safety",
+    "query": "What is included in the cache key and why?",
+    "expected_source_keys": ["documents/platform-architecture.md"],
+    "expected_terms": ["entitlement", "model version"]
+  }
+]
