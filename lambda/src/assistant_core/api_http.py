@@ -1,4 +1,3 @@
-"""HTTP plumbing for API Gateway (REST) and Lambda Function URL events."""
 
 from __future__ import annotations
 
