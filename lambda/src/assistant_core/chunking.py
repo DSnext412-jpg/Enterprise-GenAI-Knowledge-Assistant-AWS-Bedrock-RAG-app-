@@ -1,18 +1,3 @@
-"""Document parsing and token-aware chunking.
-
-Design goals:
-
-* **Deterministic chunk ids.** ``sha1(document_id | index | text prefix)`` means
-  re-ingesting the same document overwrites its chunks instead of duplicating
-  them, which makes the pipeline idempotent.
-* **Structure aware.** Splits on paragraph boundaries first, then sentences,
-  then words. Never mid-sentence unless a single sentence exceeds the budget.
-* **Overlap on real boundaries.** The overlap tail is taken as whole sentences
-  so the next chunk starts with coherent context rather than a half-sentence.
-* **Section metadata.** Markdown headings are tracked so retrieved chunks can
-  be cited as ``doc.md > Onboarding > Week 1``.
-"""
-
 from __future__ import annotations
 
 import hashlib
