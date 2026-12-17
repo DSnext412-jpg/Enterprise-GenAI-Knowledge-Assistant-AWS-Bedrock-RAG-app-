@@ -1,15 +1,3 @@
-"""Thin, resilient wrapper around the Amazon Bedrock runtime APIs.
-
-Why the Converse API instead of ``invoke_model`` with hand-built bodies?
-
-* One request/response shape for every provider (Nova, Claude, Llama, ...), so
-  the model router can swap models without provider-specific branching.
-* Token usage is returned in a stable ``usage`` block, which is what we bill
-  against.
-* Native support for guardrails, tool use and prompt caching.
-
-Only ``boto3`` is required, which the Lambda runtime already provides.
-"""
 
 from __future__ import annotations
 
