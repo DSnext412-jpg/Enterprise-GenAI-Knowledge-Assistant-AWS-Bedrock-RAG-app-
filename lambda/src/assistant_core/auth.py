@@ -1,17 +1,4 @@
-"""Caller identity and authorisation.
 
-Two entry points exist:
-
-* API Gateway REST routes use a Cognito user-pool authorizer, so the claims are
-  already on the event and no network call is needed.
-* The streaming Lambda Function URL is invoked with ``AuthType: NONE`` (Function
-  URLs cannot attach a Cognito authorizer). The handler therefore validates the
-  bearer token itself with ``cognito-idp:GetUser``, then reads group membership
-  from the claims of the token that Cognito just confirmed was valid.
-
-That avoids bundling a JWT/RSA verification library, which would be the only
-reason this deployment package needed native dependencies.
-"""
 
 from __future__ import annotations
 
