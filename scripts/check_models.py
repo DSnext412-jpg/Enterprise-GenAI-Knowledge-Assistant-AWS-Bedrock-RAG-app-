@@ -1,16 +1,4 @@
-#!/usr/bin/env python
-"""Verify that every model id in the configuration is usable in this account.
 
-Foundation model ids and cross-region inference-profile ids differ by region and
-change over time. Run this after deploying (or before changing ``MODEL_*``) to
-catch a typo before it becomes a 500 in production.
-
-    python scripts/check_models.py --region us-east-1
-
-Requires ``bedrock:ListFoundationModels`` and
-``bedrock:ListInferenceProfiles``. If those are denied, the script still prints
-the configured ids so you can check them in the Bedrock console.
-"""
 
 from __future__ import annotations
 
