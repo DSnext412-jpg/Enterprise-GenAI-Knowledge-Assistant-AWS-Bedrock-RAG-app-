@@ -1,18 +1,4 @@
-#!/usr/bin/env python
-"""Generate ``frontend/.env`` from a CDK outputs file.
 
-Deploy with outputs enabled once:
-
-    cd infra
-    cdk deploy --context stage=dev --outputs-file cdk-outputs.json
-    cd ..
-    python scripts/write_frontend_env.py
-
-Then rebuild the frontend:
-
-    cd frontend && npm run build
-    cd ../infra && cdk deploy --context stage=dev
-"""
 
 from __future__ import annotations
 
