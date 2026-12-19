@@ -1,26 +1,3 @@
-#!/usr/bin/env python
-"""Measure retrieval quality against a golden set: recall@k, MRR, term coverage.
-
-Generation quality and retrieval quality fail for different reasons, so this
-script isolates retrieval. It talks to the same OpenSearch/DynamoDB backend as
-the deployed assistant, so run it with credentials that can read the index (an
-admin SSO session or a role with the Lambda's permissions).
-
-    python scripts/evaluate_retrieval.py --top-k 8
-    python scripts/evaluate_retrieval.py --golden eval/golden_set.json --json-out eval/retrieval-report.json
-
-Golden set format::
-
-    [
-      {
-        "id": "retention-logs",
-        "query": "How long are customer logs retained?",
-        "expected_source_keys": ["documents/data-retention.md"],
-        "expected_title_contains": "Data Retention",
-        "expected_terms": ["90 days"]
-      }
-    ]
-"""
 
 from __future__ import annotations
 
