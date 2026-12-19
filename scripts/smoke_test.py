@@ -1,21 +1,3 @@
-#!/usr/bin/env python
-"""End-to-end smoke test against a deployed stack.
-
-Checks, in order:
-
-1. ``GET /health`` (unauthenticated) returns 200.
-2. Cognito sign-in with ``--username``/``--password`` yields an ID token.
-3. ``POST /query`` returns a grounded answer with citations and usage.
-4. ``POST /feedback`` accepts a rating for that request.
-
-    python scripts/smoke_test.py \
-        --api-url https://abc123.execute-api.us-east-1.amazonaws.com/dev/ \
-        --user-pool-client-id 1abc... \
-        --username admin@example.com --password '...'
-
-Uses only the standard library plus boto3 for Cognito (which is already needed
-by the rest of the project).
-"""
 
 from __future__ import annotations
 
