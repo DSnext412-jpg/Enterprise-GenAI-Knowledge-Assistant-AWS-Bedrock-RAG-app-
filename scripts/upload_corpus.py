@@ -1,19 +1,4 @@
-#!/usr/bin/env python
-"""Upload a local folder of documents to the ingestion bucket.
 
-Objects are written under ``documents/`` (the prefix the S3 event notification
-watches), so ingestion starts automatically. Classification and group metadata
-are attached as S3 user metadata and read by the ingestion pipeline.
-
-    python scripts/upload_corpus.py --bucket atlas-dev-documents-123456789012
-
-    # tag a confidential subset for a specific group
-    python scripts/upload_corpus.py --bucket ... --path corpus/confidential \
-        --classification confidential --groups hr,legal
-
-Supported extensions: .txt .md .markdown .html .htm .json .csv .log .pdf
-(PDF needs ``pypdf`` in the ingestion Lambda; see docs/DEPLOYMENT.md.)
-"""
 
 from __future__ import annotations
 
