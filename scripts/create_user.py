@@ -1,17 +1,4 @@
-#!/usr/bin/env python
-"""Create a Cognito user and add it to the ``admin`` or ``employee`` group.
 
-Self sign-up is disabled in the stack, so this is how accounts are provisioned.
-
-    python scripts/create_user.py --user-pool-id us-east-1_ABC123 \
-        --email admin@example.com --group admin --password 'TempPassw0rd!2026'
-
-    # without a password Cognito sends an invitation (requires a verified
-    # sender / SES configuration, which this stack does not set up by default)
-    python scripts/create_user.py --user-pool-id ... --email jane@example.com
-
-The password is not printed. Omit ``--password`` to let Cognito generate one.
-"""
 
 from __future__ import annotations
 
