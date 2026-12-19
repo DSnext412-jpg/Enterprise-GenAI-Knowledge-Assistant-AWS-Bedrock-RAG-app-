@@ -1,9 +1,3 @@
-"""Tests for the WebSocket streaming handler.
-
-No socket is opened: the ``@connections`` client and the pipeline are replaced
-with fakes, so these run offline and assert the frame protocol the browser
-relies on.
-"""
 
 from __future__ import annotations
 
