@@ -1,9 +1,4 @@
-"""Shared test doubles.
 
-Nothing here talks to AWS. The pipeline, retriever and ingestion code were built
-with constructor injection specifically so these fakes can stand in for Bedrock,
-OpenSearch and DynamoDB.
-"""
 
 from __future__ import annotations
 
